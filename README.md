@@ -186,7 +186,7 @@ An interactive web application celebrating Kolkata Durga Puja through pandal nav
 
 ## 🏆 Achievements & Activities
 
-- 🥈 **Hackspire Hackathon:** Secured Second Position (First Runner-Up) in a 24-hour hackathon in Kolkata.
+- 🥈 **Hackrit Hackathon:** Secured Second Position (First Runner-Up) in a 24-hour hackathon in Kolkata.
 - 💡 **Product Development:** Conceptualized and developed independent software projects addressing practical user problems.
 - 🤝 **Team Collaboration:** Participated in collaborative development and hackathon-based problem-solving.
 - 🚀 **Continuous Building:** Actively developing projects across web development, Android application development and AI-powered solutions.
