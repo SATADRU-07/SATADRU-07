@@ -219,6 +219,8 @@ An interactive web application celebrating Kolkata Durga Puja through pandal nav
 
 ---
 
+<a href="https://buildersof.tech/u/satadru-07/?utm_source=readme"><img src="https://buildersof.tech/u/satadru-07/badge.png" alt="Builder on GitHub. Builders of TIU, Techno India University" width="260"></a>
+
 ## 🤝 Let's Connect
 
 I'm always interested in connecting with developers, collaborating on meaningful projects, exploring innovative ideas and learning from the developer community.
